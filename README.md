@@ -2,7 +2,7 @@
 
 解锁 APP 开发最后一公里的新姿势。
 
-[PUA（Plugin Upload App）](https://marketplace.visualstudio.com/items?itemName=cmd-studio.pua)是一个面向 Flutter 项目的 VS Code 分发扩展，目标不是再造一个“上传按钮”，而是把应用从本地构建、版本整理、渠道配置到多平台分发这一整段最后一公里流程，收敛到一个可视化、可复用、可追踪的工作台里完成。
+PUA（Plugin Upload App）是一个面向 Flutter 项目的 VS Code 分发扩展，目标不是再造一个“上传按钮”，而是把应用从本地构建、版本整理、渠道配置到多平台分发这一整段最后一公里流程，收敛到一个可视化、可复用、可追踪的工作台里完成。
 
 传统发布流程里，开发者往往需要在命令行、构建脚本、各家应用市场后台和测试分发平台之间来回切换。PUA 把这些碎片化动作重新编排成一个统一入口，让发布动作更短、反馈更及时、错误更容易定位。
 
@@ -73,7 +73,7 @@
 
 ### 1. 安装扩展
 
-在 VS Code 中安装 `PUA` 扩展。
+在 VS Code 中安装 `PUA` 扩展, Extensions -> Install from VSIX...
 
 ### 2. 打开扩展入口
 
@@ -109,52 +109,18 @@
 4. 执行 `构建并分发` 或 `上传已有安装包`
 5. 根据任务结果决定是否重试失败节点或进入下一轮发布
 
-## 设计理念
-
-PUA 想解决的不是“如何再快一点上传一个包”，而是 APP 开发中最容易被忽视、却又最消耗注意力的最后一公里：
-
-- 发布动作散落在不同平台
-- 构建参数容易漂移
-- 更新说明重复填写
-- 渠道状态缺少统一视图
-- 出错后很难快速恢复
-
-所以在 1.0.0，我们把重点放在两个词上：
-
-- `统一入口`
-- `流程可控`
-
 ## 平台与凭证说明
 
 不同平台需要各自的 API 凭证、应用标识或发布参数。请根据面板内字段提示和平台官方文档完成配置。
 
-部分常用文档入口：
-
-- [蒲公英 API 文档](https://www.pgyer.com/doc/view/api#paramInfo)
-- [蒲公英 API 信息页面](https://www.pgyer.com/account/api)
-- [华为 AppGallery Connect API](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agcapi-getstarted-0000001111845114#section1679462873111)
-- [荣耀开放服务文档](https://developer.honor.com/cn/doc/guides/101359)
-- [小米开放平台文档](https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1134)
-- [OPPO 开放平台文档](https://open.oppomobile.com/documentation/page/info?id=10998)
-
 ## 安全说明
 
 - 平台敏感信息通过 VS Code 扩展配置和安全存储能力进行管理
+- 平台密钥凭证不出机器，无遥测
 - 建议使用最小权限原则配置各平台凭证
 - 发布前请确认版本号、包名、渠道配置与更新说明
 
-## 交流与支持
+## 最后
 
-如果你想交流 Flutter 分发、渠道发布、插件使用问题，欢迎扫码添加作者微信，备注 `PUA` 入群。
+如果这个插件对你有帮助，欢迎给个 ⭐️ Star 支持一下。
 
-![添加作者微信入群](https://github.com/JewSaten/PUA/raw/HEAD/images/wechat.jpg)
-
-如果这个插件对你有帮助，欢迎给个 [⭐️ Star](https://github.com/JewSaten/PUA) 支持一下。
-
-## 工具使用条款
-
-使用本工具即表示您同意以下条款：
-
-- 自觉遵守各分发平台服务协议及 API 使用规范
-- 对因不当使用本工具而产生的任何后果自行负责
-- 本工具作者不对任何违规使用行为或由此产生的损失承担责任
